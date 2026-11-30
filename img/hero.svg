@@ -21,10 +21,10 @@
 <rect x="0" y="132" width="1280" height="4" fill="#17807A"/>
 <text x="36" y="63" font-size="33" font-weight="700" fill="#FFFFFF" letter-spacing="0.6">ПУТЬ АБИТУРИЕНТА-ЦЕЛЕВИКА</text>
 <text x="36" y="93" font-size="15" fill="#C9D6E2">8 шагов от выбора отрасли до договора о целевом обучении</text>
-<text x="36" y="113" font-size="11" fill="#8FA6B8">Строительство и архитектура · вузы Екатеринбурга · кампания 2026–2027</text>
+<text x="36" y="113" font-size="11" fill="#8FA6B8">Все направления подготовки · вузы Екатеринбурга · кампания 2026–2027</text>
 <rect x="1056" y="30" width="188" height="88" rx="8" fill="#264360"/>
 <text x="1072" y="57" font-size="10.5" font-weight="700" fill="#86C7BE" letter-spacing="0.4">СВЕРДЛОВСКАЯ ОБЛАСТЬ</text>
-<text x="1072" y="79" font-size="9.5" fill="#C9D6E2">УрФУ · УрГАХУ · Минстрой СО</text>
+<text x="1072" y="79" font-size="9.5" fill="#C9D6E2">Вузы и работодатели региона</text>
 <text x="1072" y="99" font-size="9.5" fill="#8FA6B8">«Работа России» · Госуслуги</text>
 <rect x="32" y="172" width="284" height="218" rx="10" fill="#FFFFFF" filter="url(#sh)"/>
 <g clip-path="url(#cc1)"><rect x="32" y="172" width="284" height="4.5" fill="#17807A"/></g>
@@ -33,10 +33,10 @@
 <g transform="translate(276,210)"><circle cx="0" cy="0" r="9" fill="none" stroke="#17807A" stroke-width="2.2"/></g>
 <text x="54" y="230" font-size="16.5" font-weight="700" fill="#12304F">Выбор направления</text>
 <text x="54" y="251" font-size="16.5" font-weight="700" fill="#12304F">и вуза</text>
-<text x="54" y="270" font-size="10.8" fill="#5C6873">УрФУ: 08.03.01 «Строительство» (математика,</text>
-<text x="54" y="284.5" font-size="10.8" fill="#5C6873">русский, физика/информатика)</text>
-<text x="54" y="304.5" font-size="10.8" fill="#97A6B3">УрГАХУ: 07.03.01 / 07.03.04 (+ рисунок и</text>
-<text x="54" y="319.0" font-size="10.8" fill="#97A6B3">композиция)</text>
+<text x="54" y="270" font-size="10.8" fill="#5C6873">Экзамены: математика и русский + физика,</text>
+<text x="54" y="284.5" font-size="10.8" fill="#5C6873">информатика или химия — по направлению</text>
+<text x="54" y="304.5" font-size="10.8" fill="#97A6B3">Творческие программы: рисунок, композиция,</text>
+<text x="54" y="319.0" font-size="10.8" fill="#97A6B3">портфолио и отдельные испытания в вузе</text>
 <rect x="44" y="360" width="253" height="20" rx="10" fill="#FDF1E3"/>
 <circle cx="58" cy="370" r="3.2" fill="#E08A2E"/>
 <text x="68" y="374" font-size="10" font-weight="700" fill="#B06A28" letter-spacing="0.3">10 КЛАСС — ФЕВРАЛЬ</text>
@@ -47,8 +47,8 @@
 <g transform="translate(586,210)"><circle cx="-1.5" cy="-1.5" r="6.8" fill="none" stroke="#17807A" stroke-width="2.2"/><line x1="3.6" y1="3.6" x2="8.6" y2="8.6" stroke="#17807A" stroke-width="2.2" stroke-linecap="round"/></g>
 <text x="364" y="240" font-size="16.5" font-weight="700" fill="#12304F">Поиск заказчика</text>
 <text x="364" y="268" font-size="10.8" fill="#5C6873">Раздел «Целевое обучение» на «Работе России»</text>
-<text x="364" y="288.0" font-size="10.8" fill="#97A6B3">Фильтры: Свердловская область, строительство,</text>
-<text x="364" y="302.5" font-size="10.8" fill="#97A6B3">архитектура</text>
+<text x="364" y="288.0" font-size="10.8" fill="#97A6B3">Фильтры: регион, отрасль, направление</text>
+<text x="364" y="302.5" font-size="10.8" fill="#97A6B3">подготовки и будущая профессия</text>
 <rect x="354" y="360" width="253" height="20" rx="10" fill="#FDF1E3"/>
 <circle cx="368" cy="370" r="3.2" fill="#E08A2E"/>
 <text x="378" y="374" font-size="10" font-weight="700" fill="#B06A28" letter-spacing="0.3">МАРТ — 10 ИЮНЯ</text>
@@ -70,8 +70,8 @@
 <text x="1002" y="215.5" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
 <g transform="translate(1206,210)"><path d="M-10,-6 h6.5 l2.2,3 h9.3 v10 a1.6,1.6 0 0 1 -1.6,1.6 h-14.8 a1.6,1.6 0 0 1 -1.6,-1.6 z" fill="none" stroke="#17807A" stroke-width="2.2" stroke-linejoin="round"/></g>
 <text x="984" y="240" font-size="16.5" font-weight="700" fill="#12304F">Портфолио и проект</text>
-<text x="984" y="268" font-size="10.8" fill="#5C6873">Сценография объекта, чертежи, модель</text>
-<text x="984" y="288.0" font-size="10.8" fill="#97A6B3">Схема-инфографика и презентация для заказчика</text>
+<text x="984" y="268" font-size="10.8" fill="#5C6873">Работы по профессии: проекты, исследования,</text>
+<text x="984" y="288.0" font-size="10.8" fill="#97A6B3">практический продукт и презентация заказчику</text>
 <rect x="974" y="360" width="253" height="20" rx="10" fill="#FDF1E3"/>
 <circle cx="988" cy="370" r="3.2" fill="#E08A2E"/>
 <text x="998" y="374" font-size="10" font-weight="700" fill="#B06A28" letter-spacing="0.3">КРУГЛЫЙ ГОД</text>
@@ -118,9 +118,9 @@
 <g clip-path="url(#cc8)"><rect x="32" y="434" width="284" height="4.5" fill="#12304F"/></g>
 <circle cx="72" cy="472" r="14" fill="#12304F"/>
 <text x="72" y="477.5" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
-<g transform="translate(276,472)"><rect x="-10.5" y="-1.5" width="8.5" height="12" fill="none" stroke="#12304F" stroke-width="2.2" stroke-linejoin="round"/><rect x="1.8" y="-8.5" width="8.7" height="19" fill="none" stroke="#12304F" stroke-width="2.2" stroke-linejoin="round"/><line x1="-7.6" y1="2" x2="-5" y2="2" stroke="#12304F" stroke-width="1.6"/><line x1="-7.6" y1="5.5" x2="-5" y2="5.5" stroke="#12304F" stroke-width="1.6"/><line x1="4.6" y1="-5" x2="7.8" y2="-5" stroke="#12304F" stroke-width="1.6"/><line x1="4.6" y1="-1.2" x2="7.8" y2="-1.2" stroke="#12304F" stroke-width="1.6"/><line x1="4.6" y1="2.6" x2="7.8" y2="2.6" stroke="#12304F" stroke-width="1.6"/></g>
+<g transform="translate(276,472)"><rect x="-10" y="-5" width="20" height="13.5" rx="2" fill="none" stroke="#12304F" stroke-width="2.2" stroke-linejoin="round"/><path d="M-4,-5 v-2.2 a1.8,1.8 0 0 1 1.8,-1.8 h4.4 a1.8,1.8 0 0 1 1.8,1.8 v2.2" fill="none" stroke="#12304F" stroke-width="2.2" stroke-linejoin="round"/><line x1="-1.8" y1="1.2" x2="1.8" y2="1.2" stroke="#12304F" stroke-width="2.2" stroke-linecap="round"/></g>
 <text x="54" y="502" font-size="16.5" font-weight="700" fill="#12304F">Старт в профессии</text>
-<text x="54" y="530" font-size="10.8" fill="#5C6873">Практика на объектах заказчика с 1 курса</text>
+<text x="54" y="530" font-size="10.8" fill="#5C6873">Практика и стажировки у заказчика с 1 курса</text>
 <text x="54" y="550.0" font-size="10.8" fill="#97A6B3">Наставник, стипендия, карьерная траектория</text>
 <rect x="44" y="622" width="253" height="20" rx="10" fill="#FDF1E3"/>
 <circle cx="58" cy="632" r="3.2" fill="#E08A2E"/>
@@ -166,5 +166,5 @@
 <text x="1040" y="706" font-size="11" font-weight="700" fill="#12304F" text-anchor="middle">август</text>
 <text x="1040" y="737" font-size="8.8" fill="#7C8A97" text-anchor="middle">договор: студент —</text>
 <text x="1040" y="749" font-size="8.8" fill="#7C8A97" text-anchor="middle">заказчик — вуз</text>
-<text x="640" y="824" font-size="8.6" fill="#78879A" text-anchor="middle">Продукт индивидуального проекта «Целевое обучение как путь к высшему образованию», 10 класс, Екатеринбург, 2026. Источники: ФЗ-273, ПП РФ № 555, распоряжение № 803-р, «Работа России», УрФУ, УрГАХУ</text>
+<text x="640" y="824" font-size="8.6" fill="#78879A" text-anchor="middle">Продукт индивидуального проекта «Целевое обучение как путь к высшему образованию», 10 класс, Екатеринбург, 2026. Источники: ФЗ-273, ПП РФ № 555, распоряжение № 803-р, «Работа России», Минобрнауки России</text>
 </svg>
